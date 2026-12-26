@@ -132,9 +132,8 @@ export default function LandingPage() {
           <div className="flex flex-col items-start gap-2"><b className="text-slate-900">Resources</b><a href="#how">How It Works</a><a href="#faq">FAQ and Help</a></div>
           <div className="flex flex-col items-start gap-2">
             <b className="text-slate-900">Developer</b><span>Designed &amp; Developed by Devraj Mahera</span><span>MCA, GLS University</span>
-            <a href="https://github.com/https:/Devraj-84" target="_blank" rel="noreferrer">GitHub</a>
-            <a href="www.linkedin.com/in/devraj-mahera-6a0879308" target="_blank" rel="noreferrer">LinkedIn</a>
-          </div>
+        <a href="https://github.com/Devraj-84" target="_blank" rel="noreferrer">GitHub</a>
+<a href="https://www.linkedin.com/in/devraj-mahera-6a0879308" target="_blank" rel="noreferrer">LinkedIn</a>  </div>
         </div>
         <p className="pb-6 text-center text-xs text-slate-500">© {new Date().getFullYear()} True Guidance — Academic Project.</p>
       </footer>
